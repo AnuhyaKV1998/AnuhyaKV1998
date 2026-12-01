@@ -11,6 +11,6 @@ Flood and natural catastrophe risk, with a focus on damage and impact data.
 
 **Tools:** Python (NumPy, pandas, SciPy, GeoPandas), QGIS, Google Earth Engine
 
-**Languages:** English,German (B1), Telugu, Hindi.
+**Languages:** English, German (B1), Telugu, Hindi.
 
 📍 Munich, Germany · [LinkedIn](https://www.linkedin.com/in/venkata-anuhya-k-88633b26b)
