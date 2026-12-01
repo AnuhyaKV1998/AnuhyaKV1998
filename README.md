@@ -13,4 +13,4 @@ Flood and natural catastrophe risk, with a focus on damage and impact data.
 
 **Languages:** English, Telugu, Hindi, Kannada (working), German (B1)
 
-📍 Munich, Germany · [LinkedIn](www.linkedin.com/in/venkata-anuhya-k-88633b26b)
+📍 Munich, Germany · [LinkedIn](https://www.linkedin.com/in/venkata-anuhya-k-88633b26b)
